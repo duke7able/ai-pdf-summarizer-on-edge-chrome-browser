@@ -1,6 +1,6 @@
 {
   "name": "nano-ai-pdf",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "This package helps you summarize pdfs using Gemini nano on edge or on browser, making it compliant safe, faster and free",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -22,6 +22,7 @@
     "browser"
   ],
   "author": "Shreyan Mehta",
+  "license": "GPL-3.0 license",
   "devDependencies": {
     "@types/jest": "^29.0.0",
     "@types/node": "^20.0.0",
