@@ -1,4 +1,7 @@
 node_modules
 test
 dist
-test package
+test-published
+test-cases
+package-lock.json
+test-package
