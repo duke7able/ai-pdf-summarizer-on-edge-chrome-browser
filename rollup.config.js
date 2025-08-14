@@ -21,7 +21,7 @@ export default [
       },
     ],
     plugins: [
-      peerDepsExternal(),
+      peerDepsExternal({ exclude: ["react-pdftotext"] }),
       resolve(),
       commonjs(),
       typescript({
