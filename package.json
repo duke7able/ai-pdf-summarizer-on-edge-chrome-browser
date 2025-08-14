@@ -1,6 +1,6 @@
 {
   "name": "nano-ai-pdf",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "This package helps you summarize pdfs using Gemini nano on edge or on browser, making it compliant safe, faster and free",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -14,9 +14,8 @@
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
     "test:ci": "jest --ci --coverage --watchAll=false",
-    "prebuild" : "nvm use lts/iron && npm i",
-    "prepublish" : "npm run build:rollup",
-    "publish": "npm publish"
+    "prebuild" : ". \"$NVM_DIR/nvm.sh\" && nvm use lts/iron && npm i",
+    "prepack" : "npm run build:rollup"
   },
   "keywords": [
     "browser-llm",
